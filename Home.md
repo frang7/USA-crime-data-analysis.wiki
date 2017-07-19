@@ -8,7 +8,7 @@ We used **Miniconda** to create two different environment one for Python version
 
 We used several libraries to produce our work in order:
 ### USA CRIMES 
-*pandas 
+* pandas 
 * numpy 
 * matplotlib
 * matplotlib.pyplot
@@ -18,7 +18,7 @@ We used several libraries to produce our work in order:
 * json
 * from branca.colormap import linear
 
-###LA crimes & LA prediction
+### LA crimes & LA prediction
 
 * pandas
 * numpy 
